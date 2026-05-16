@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-agentreplay.agentReplayTrace",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development", "AI"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/sharadselvam/n8n-nodes-agentreplay#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/sharadselvam/n8n-nodes-agentreplay"
+			}
+		]
+	}
+}
