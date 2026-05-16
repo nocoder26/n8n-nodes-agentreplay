@@ -6,12 +6,12 @@
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://github.com/sharadselvam/n8n-nodes-agentreplay#credentials"
+				"url": "https://github.com/nocoder26/n8n-nodes-agentreplay#credentials"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://github.com/sharadselvam/n8n-nodes-agentreplay"
+				"url": "https://github.com/nocoder26/n8n-nodes-agentreplay"
 			}
 		]
 	}

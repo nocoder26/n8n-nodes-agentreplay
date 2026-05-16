@@ -11,7 +11,7 @@ export class AgentReplayApi implements ICredentialType {
 
 	displayName = 'AgentReplay API';
 
-	documentationUrl = 'https://github.com/sharadselvam/n8n-nodes-agentreplay#credentials';
+	documentationUrl = 'https://github.com/nocoder26/n8n-nodes-agentreplay#credentials';
 
 	icon: Icon = {
 		light: 'file:../nodes/AgentReplayTrace/agentReplay.svg',

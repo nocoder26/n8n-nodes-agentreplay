@@ -3,7 +3,7 @@
 	"version": "0.1.0",
 	"description": "Capture n8n workflow executions as shareable replay URLs. Loom for agent runs.",
 	"license": "MIT",
-	"homepage": "https://github.com/sharadselvam/n8n-nodes-agentreplay",
+	"homepage": "https://github.com/nocoder26/n8n-nodes-agentreplay",
 	"keywords": [
 		"n8n-community-node-package",
 		"n8n",
@@ -20,7 +20,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/sharadselvam/n8n-nodes-agentreplay.git"
+		"url": "git+https://github.com/nocoder26/n8n-nodes-agentreplay.git"
 	},
 	"engines": {
 		"node": ">=20.15"

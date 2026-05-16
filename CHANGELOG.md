@@ -27,4 +27,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   require host APIs not available to community nodes; tracked in the v1 roadmap.
   `source_version` reports this package's version.
 
-[0.1.0]: https://github.com/sharadselvam/n8n-nodes-agentreplay/releases/tag/v0.1.0
+[0.1.0]: https://github.com/nocoder26/n8n-nodes-agentreplay/releases/tag/v0.1.0

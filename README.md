@@ -107,7 +107,7 @@ handles this via GitHub OIDC — **do not modify its `permissions:` block**.
 
 1. On npmjs.com: package settings → **Publish access → Trusted Publishers**.
 2. Add a publisher: **GitHub Actions**, repo
-   `sharadselvam/n8n-nodes-agentreplay`, workflow `publish.yml`, environment
+   `nocoder26/n8n-nodes-agentreplay`, workflow `publish.yml`, environment
    blank.
 3. Push a version tag — the workflow publishes with `--provenance`
    automatically:
